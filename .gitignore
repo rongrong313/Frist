@@ -1,0 +1,35 @@
+# ===== Maven / 编译产物 =====
+target/
+build/
+*.class
+*.jar
+*.war
+*.ear
+
+# ===== IDE 配置 =====
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+
+# ===== 日志 =====
+*.log
+logs/
+
+# ===== 前端依赖（如以后安装） =====
+node_modules/
+dist/
+npm-debug.log*
+
+# ===== 系统垃圾文件 =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== 本地敏感配置（按需取消注释后忽略） =====
+# application-local.yml
+# application-secret.yml
