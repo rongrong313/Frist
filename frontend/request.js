@@ -42,7 +42,7 @@ request.interceptors.response.use(
     const res = response.data
 
     // code = 1 成功，把 data 直接交给业务代码
-    if (res.code === 1) {
+    if (res.code === 200) {
       return res
     }
 
