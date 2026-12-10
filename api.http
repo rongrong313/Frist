@@ -13,7 +13,7 @@
 @host = http://localhost:8090
 
 # 登录成功后把返回的 token 粘到这里（很长的一串，以 eyJ 开头）
-@adminToken = eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoi6LaF57qn566h55CG5ZGYIiwiaWQiOjEsInR5cGUiOiJhZG1pbiIsInVzZXJuYW1lIjoiYWRtaW4iLCJpYXQiOjE3OTYxMTE5MjYsImV4cCI6MTc5NjcxNjcyNn0.24PesLDbHm5lvV9Uj6IwwyW5SvMIQ2Pqk19Qitm7KQ0
+@adminToken = eyJhbGciOiJIUzI1NiJ9.eyJuYW1lIjoi6LaF57qn566h55CG5ZGYIiwiaWQiOjEsInR5cGUiOiJhZG1pbiIsInVzZXJuYW1lIjoiYWRtaW4iLCJpYXQiOjE3OTY4ODUwNDQsImV4cCI6MTc5NzQ4OTg0NH0.5fcBj2-Jc23RWZiLthQBL38YathNW0K7lS9-Fd5-dVc
 @userToken = 请替换成用户登录返回的token
 
 
@@ -179,4 +179,8 @@ token: {{userToken}}
 ### 17. 查当前用户 —— 用管理端令牌冒充用户端
 # 期望：code=401
 GET {{host}}/user/info
+token: {{adminToken}}
+
+### 18. 根据ID查询员工信息
+GET {{host}}/admin/employee/1
 token: {{adminToken}}
